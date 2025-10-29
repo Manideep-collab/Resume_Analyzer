@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+pypdf2
+python-multipart
+motor
+google-genai
+python-dotenv
+aiofiles
+passlib==1.7.4
+python-jose
+bcrypt==4.3.0
